@@ -1,1 +1,0 @@
-![](https://www.google.nl/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiT5cDj_dPgAhULy6QKHT1AAjAQjRx6BAgBEAU&url=https%3A%2F%2Fwww.kisspng.com%2Fpng-rock-climbing-climbing-wall-clip-art-simple-cool-r-284945%2F&psig=AOvVaw1wDLAw3YtoauHEOYZh4mlT&ust=1551084275954751)
