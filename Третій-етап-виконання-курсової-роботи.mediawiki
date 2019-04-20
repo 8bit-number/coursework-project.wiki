@@ -1,2 +1,2 @@
-камінг сун
 ==Діаграма класів==
+[[https://github.com/8bit-number/coursework-project/blob/master/diagramsss/diagram.jpg]]
